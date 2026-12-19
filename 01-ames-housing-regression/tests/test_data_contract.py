@@ -19,7 +19,9 @@ Execução e independência de dados externos
   — mantendo a suíte rápida e portável para futuro `git subtree split`.
 """
 
-# TODO: Criar fixtures com pequenos DataFrames sintéticos em memória (sem CSV real, kaggle.json ou Drive).
-# TODO: Testar validação de colunas obrigatórias e tipos esperados via `from src.data_contract import ...`.
+# TODO: Criar fixtures com pequenos DataFrames sintéticos em memória
+#       (sem CSV real, kaggle.json ou Drive).
+# TODO: Testar validação de colunas obrigatórias e tipos esperados via
+#       `from src.data_contract import ...`.
 # TODO: Testar detecção de valores fora de faixa fisicamente válida.
 # TODO: Testar unicidade de IDs e sinalização de categorias exclusivas no teste.

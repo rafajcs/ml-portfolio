@@ -25,10 +25,16 @@ Alinhamento objetivo-métrica
 - O placar público do Kaggle é apenas sanity check esporádico — nunca guia de tuning.
 """
 
-# TODO: Fase 1 — Gerar e persistir índices fixos da CV estratificada por quantis de log1p(SalePrice).
-# TODO: Fase 1 — Orquestrar baseline end-to-end com Ridge em z=log1p(y) e salvar submissão Kaggle válida.
-# TODO: Fase 2 — Suportar execução isolada de cada bloco de feature engineering e hipótese controlada de outliers via CV.
-# TODO: Fase 3 — Comparar famílias: lineares (Ridge, Lasso, ElasticNet) vs. boosting (LightGBM, XGBoost, CatBoost).
-# TODO: Fase 4 — Integrar busca bayesiana com Optuna (espaço enxuto e regularização forte para evitar sobreajuste do CV).
-# TODO: Fase 4 — Implementar combinação linear ponderada ou stacking regularizado exclusivamente sobre previsões OOF.
+# TODO: Fase 1 — Gerar e persistir índices fixos da CV estratificada por
+#       quantis de log1p(SalePrice).
+# TODO: Fase 1 — Orquestrar baseline end-to-end com Ridge em z=log1p(y) e salvar
+#       submissão Kaggle válida.
+# TODO: Fase 2 — Suportar execução isolada de cada bloco de feature engineering
+#       e hipótese controlada de outliers via CV.
+# TODO: Fase 3 — Comparar famílias: lineares (Ridge, Lasso, ElasticNet) vs.
+#       boosting (LightGBM, XGBoost, CatBoost).
+# TODO: Fase 4 — Integrar busca bayesiana com Optuna (espaço enxuto e
+#       regularização forte para evitar sobreajuste do CV).
+# TODO: Fase 4 — Implementar combinação linear ponderada ou stacking regularizado
+#       exclusivamente sobre previsões OOF.
 # TODO: Persistir metadados da rodada compatíveis com experiments/experiment_log.md.

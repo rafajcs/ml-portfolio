@@ -19,5 +19,7 @@ Saídas esperadas (a implementar):
 """
 
 # TODO: Resolver PROJECT_ROOT com pathlib.Path e aplicar override ML_DATA_DIR / ML_ARTIFACTS_DIR.
-# TODO: Definir SEED global, IMAGE_SIZE=(64, 64), modo base RGB (e placeholder de extensão 13 bandas).
-# TODO: Listar as 10 classes oficiais do EuroSAT e proporções de split estratificado treino/val/teste.
+# TODO: Definir SEED global, IMAGE_SIZE=(64, 64), modo base RGB
+#       (e placeholder de extensão 13 bandas).
+# TODO: Listar as 10 classes oficiais do EuroSAT e proporções de split
+#       estratificado treino/val/teste.

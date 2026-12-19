@@ -18,7 +18,9 @@ Saídas esperadas (a implementar):
     - Estratificação de FN/FP por faixa de `Amount` e janela de `Time`.
 """
 
-# TODO: Implementar cálculo de PR-AUC / Average Precision (proibir acurácia global como critério principal).
-# TODO: Implementar busca de limiar ótimo sob matriz de custo FN vs. FP (ajustado apenas em OOF/validação).
+# TODO: Implementar cálculo de PR-AUC / Average Precision (proibir acurácia
+#       global como critério principal).
+# TODO: Implementar busca de limiar ótimo sob matriz de custo FN vs. FP
+#       (ajustado apenas em OOF/validação).
 # TODO: Gerar insumos de curva Precision-Recall e matriz de confusão no limiar escolhido.
 # TODO: Estratificar erros (FN e FP) por faixa de Amount e janela de Time.

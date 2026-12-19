@@ -24,7 +24,11 @@ Saídas esperadas (a implementar):
       ordinais com hierarquia fixa, nominais e lista de nulos estruturais.
 """
 
-# TODO: Definir PROJECT_ROOT via pathlib.Path e aplicar override opcional de ML_DATA_DIR / ML_ARTIFACTS_DIR.
-# TODO: Definir SEED global e parâmetros da CV fixa (n_splits=5 ou 10, n_quantis para estratificação de log1p(y)).
-# TODO: Fase 0 — Preencher ID_COL, TARGET_COL e listas semânticas (contínuas, discretas/códigos, ordinais, nominais).
-# TODO: Fase 0 — Registrar mapeamentos ordinais explícitos e colunas com NA estrutural (conforme data_description.txt).
+# TODO: Definir PROJECT_ROOT via pathlib.Path e override opcional de
+#       ML_DATA_DIR / ML_ARTIFACTS_DIR.
+# TODO: Definir SEED global e parâmetros da CV fixa (n_splits=5 ou 10,
+#       n_quantis para estratificação de log1p(y)).
+# TODO: Fase 0 — Preencher ID_COL, TARGET_COL e listas semânticas
+#       (contínuas, discretas/códigos, ordinais, nominais).
+# TODO: Fase 0 — Registrar mapeamentos ordinais explícitos e colunas com NA
+#       estrutural (conforme data_description.txt).

@@ -30,9 +30,13 @@ Regras anti-vazamento
 """
 
 # TODO: Fase 1 — Definir transformador mínimo de baseline para o modelo linear regularizado (Ridge).
-# TODO: Fase 2 — Implementar bloco isolado de imputação condicional por grupo (fit apenas no treino da dobra).
+# TODO: Fase 2 — Implementar bloco isolado de imputação condicional por grupo
+#       (fit apenas no treino da dobra).
 # TODO: Fase 2 — Implementar bloco isolado de mapeamento ordinal explícito.
-# TODO: Fase 2 — Implementar atributos de domínio (área total real, idade na venda, tempo desde reforma, banh./quarto, flags).
+# TODO: Fase 2 — Implementar atributos de domínio (área total real, idade na
+#       venda, tempo desde reforma, banh./quarto, flags).
 # TODO: Fase 2 — Implementar bloco isolado de transformação de assimetria (ramo linear).
-# TODO: Fase 2 — Prever opção de target encoding suavizado e seleção de atributos estritamente in-fold.
-# TODO: Fase 3 — Separar builders de pré-processamento para ramo linear vs. ramo de árvores (LightGBM/XGBoost/CatBoost).
+# TODO: Fase 2 — Prever opção de target encoding suavizado e seleção de
+#       atributos estritamente in-fold.
+# TODO: Fase 3 — Separar builders de pré-processamento para ramo linear vs.
+#       ramo de árvores (LightGBM/XGBoost/CatBoost).

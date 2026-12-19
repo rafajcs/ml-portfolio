@@ -21,6 +21,8 @@ Saídas esperadas (em `RUNS_DIR` / `ML_ARTIFACTS_DIR`, gitignorado):
 """
 
 # TODO: Orquestrar baseline linear forte (TF-IDF + LinearSVM ou LogisticRegression) em CPU.
-# TODO: Orquestrar full fine-tuning de DistilBERT (GPU T4 no Colab) medindo tempo/época e pico de VRAM.
-# TODO: Orquestrar fine-tuning eficiente com LoRA (peft) registrando contagem de parâmetros treináveis.
+# TODO: Orquestrar full fine-tuning de DistilBERT (GPU T4 no Colab) medindo
+#       tempo/época e pico de VRAM.
+# TODO: Orquestrar fine-tuning eficiente com LoRA (peft) registrando contagem
+#       de parâmetros treináveis.
 # TODO: Persistir checkpoints/adaptadores e previsões em ML_ARTIFACTS_DIR.

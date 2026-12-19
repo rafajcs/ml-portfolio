@@ -1,4 +1,4 @@
-"""Orquestração de treino (CNN vs. MobileNetV3/ConvNeXt vs. ViT) — Nível 4 (`04-eurosat-vision-edge`).
+"""Treino (CNN vs. MobileNetV3/ConvNeXt vs. ViT) — Nível 4 (`04-eurosat-vision-edge`).
 
 Responsabilidade
 ----------------

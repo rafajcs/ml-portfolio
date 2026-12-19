@@ -21,6 +21,9 @@ Execução e independência de dados externos
 """
 
 # TODO: Criar pequenos DataFrames sintéticos em memória (sem CSV real, kaggle.json ou Drive).
-# TODO: Testar invariância de parâmetros ajustados após alterar valores no conjunto de validação/teste.
-# TODO: Testar isolamento de target encoding suavizado e imputação condicional por grupo entre dobras.
-# TODO: Testar disjunção e reprodutibilidade (mesma seed) dos índices da CV estratificada por quantis.
+# TODO: Testar invariância de parâmetros ajustados após alterar valores no
+#       conjunto de validação/teste.
+# TODO: Testar isolamento de target encoding suavizado e imputação condicional
+#       por grupo entre dobras.
+# TODO: Testar disjunção e reprodutibilidade (mesma seed) dos índices da CV
+#       estratificada por quantis.

@@ -21,5 +21,6 @@ Saídas esperadas (a implementar):
 
 # TODO: Resolver PROJECT_ROOT com pathlib.Path e aplicar override ML_DATA_DIR / ML_ARTIFACTS_DIR.
 # TODO: Definir SEED global, nomes das colunas e parâmetros do StratifiedKFold.
-# TODO: Definir configuração opcional de split temporal (para checar vazamento futuro -> passado em Time).
+# TODO: Definir configuração opcional de split temporal (checar vazamento
+#       futuro -> passado em Time).
 # TODO: Definir pesos relativos de falso negativo vs. falso positivo para seleção de limiar.

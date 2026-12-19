@@ -15,6 +15,7 @@ Execução e independência de dados externos
   — mantendo a suíte rápida e portável para futuro `git subtree split`.
 """
 
-# TODO: Criar tensores/imagens sintéticas em memória (sem baixar dataset real, kaggle.json ou Drive).
+# TODO: Criar tensores/imagens sintéticas em memória (sem dataset real,
+#       kaggle.json ou Drive).
 # TODO: Testar validação de dimensões, canais e faixas de pixel.
 # TODO: Testar validação dos rótulos das 10 classes.

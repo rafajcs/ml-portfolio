@@ -17,6 +17,8 @@ Saídas esperadas (a implementar):
       `NaN`/`Inf` e respeitando o tamanho esperado por cada arquitetura.
 """
 
-# TODO: Definir transformações de treino com augmentation adequada a imagens aéreas (sem violar invariâncias).
+# TODO: Definir transformações de treino com augmentation adequada a imagens
+#       aéreas (sem violar invariâncias).
 # TODO: Definir transformações determinísticas de validação/teste (zero augmentation aleatória).
-# TODO: Suportar normalização compatível com backbones timm/transformers e com estatísticas do treino.
+# TODO: Suportar normalização compatível com backbones timm/transformers e
+#       com estatísticas do treino.

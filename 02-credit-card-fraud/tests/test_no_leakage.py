@@ -20,6 +20,7 @@ Execução e independência de dados externos
 """
 
 # TODO: Criar pequenos DataFrames sintéticos em memória (sem CSV real, kaggle.json ou Drive).
-# TODO: Garantir que o resampling via imbalanced-learn nunca seja aplicado ao conjunto de validação/teste.
+# TODO: Garantir que o resampling via imbalanced-learn nunca seja aplicado ao
+#       conjunto de validação/teste.
 # TODO: Testar invariância dos scalers de Amount/Time frente a perturbações na validação/teste.
 # TODO: Testar que split temporal não permite amostras futuras no conjunto de treino.

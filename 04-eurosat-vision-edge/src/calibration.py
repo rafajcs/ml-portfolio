@@ -21,4 +21,5 @@ Saídas esperadas (a implementar):
 
 # TODO: Implementar cálculo de ECE (Expected Calibration Error) e dados da curva de confiabilidade.
 # TODO: Implementar ajuste de Temperature Scaling (T > 0) exclusivamente sobre logits de validação.
-# TODO: Persistir relatório comparativo ECE pré vs. pós calibração (sem tocar no teste durante o fit).
+# TODO: Persistir relatório comparativo ECE pré vs. pós calibração
+#       (sem tocar no teste durante o fit).

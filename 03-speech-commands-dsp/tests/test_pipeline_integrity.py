@@ -16,6 +16,8 @@ Execução e independência de dados externos
   ou Google Drive — mantendo a suíte rápida e portável para futuro `git subtree split`.
 """
 
-# TODO: Testar shapes determinísticos de FFT/MFCC e espectrograma Mel 2D com arrays sintéticos em memória.
+# TODO: Testar shapes determinísticos de FFT/MFCC e espectrograma Mel 2D com
+#       arrays sintéticos em memória.
 # TODO: Testar ausência de NaN/Inf pós-extração e preservação da contagem de amostras.
-# TODO: Testar contrato de I/O de exportação usando um modelo sintético mínimo em memória (sem pesos baixados/Drive).
+# TODO: Testar contrato de I/O de exportação usando um modelo sintético mínimo
+#       em memória (sem pesos baixados/Drive).

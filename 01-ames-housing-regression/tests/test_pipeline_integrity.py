@@ -17,7 +17,8 @@ Execução e independência de dados externos
   — mantendo a suíte rápida e portável para futuro `git subtree split`.
 """
 
-# TODO: Criar fixtures com pequenos DataFrames sintéticos em memória (nulos estruturais, reais e categoria inédita).
+# TODO: Criar fixtures com pequenos DataFrames sintéticos em memória
+#       (nulos estruturais, reais e categoria inédita).
 # TODO: Testar ausência de NaN/Inf pós-transformação em ambos os ramos (linear e árvores).
 # TODO: Testar preservação de contagem de linhas e alinhamento de IDs.
 # TODO: Testar contrato do gerador de submissão Kaggle (colunas, tipos, não negatividade).

@@ -41,8 +41,12 @@ Restrições multiplataforma
 """
 
 # TODO: Resolver REPO_ROOT via Path(__file__).resolve().parent e mapear subprojetos válidos.
-# TODO: Implementar helper multiplataforma para localizar o interpretador do .venv de cada subprojeto.
-# TODO: Implementar CLI (argparse) com subcomandos: setup, lint, format, test, check-contract, clean-cache.
-# TODO: Garantir que `test` e `check-contract` rodem sempre em subprocesso isolado com cwd=REPO_ROOT/<projeto> e `-m pytest`.
-# TODO: Garantir que `setup` alerte sobre pacotes exclusivos de Windows, transitivos desnecessários e wheels nvidia-*.
+# TODO: Implementar helper multiplataforma para localizar o interpretador do
+#       .venv de cada subprojeto.
+# TODO: Implementar CLI (argparse) com subcomandos: setup, lint, format, test,
+#       check-contract, clean-cache.
+# TODO: Garantir que `test` e `check-contract` rodem sempre em subprocesso
+#       isolado com cwd=REPO_ROOT/<projeto> e `-m pytest`.
+# TODO: Garantir que `setup` alerte sobre pacotes exclusivos de Windows,
+#       transitivos desnecessários e wheels nvidia-*.
 # TODO: Garantir códigos de saída claros e logs legíveis no PowerShell e no terminal do Colab.

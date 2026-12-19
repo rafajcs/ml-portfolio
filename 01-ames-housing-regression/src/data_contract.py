@@ -23,7 +23,9 @@ Saídas esperadas (a implementar):
 """
 
 # TODO: Fase 0 — Definir esquema esperado, tipos e colunas obrigatórias de treino e teste.
-# TODO: Fase 0 — Implementar checagem de unicidade de IDs e ausência de sobreposição entre treino e teste.
+# TODO: Fase 0 — Implementar checagem de unicidade de IDs e ausência de
+#       sobreposição entre treino e teste.
 # TODO: Fase 0 — Implementar validação de faixas fisicamente válidas (datas, áreas, contagens).
 # TODO: Fase 0 — Implementar auditoria de nulos estruturais vs. faltantes reais.
-# TODO: Fase 0 — Implementar detecção de categorias exclusivas no teste e drift simples treino vs. teste.
+# TODO: Fase 0 — Implementar detecção de categorias exclusivas no teste e
+#       drift simples treino vs. teste.

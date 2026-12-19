@@ -27,10 +27,16 @@ Saídas esperadas (a implementar):
       artefatos para gráficos SHAP globais/locais em `reports/figures/`.
 """
 
-# TODO: Fase 1 — Definir cálculo de RMSE em log1p(y) / RMSLE em y com validação de não negatividade após expm1.
-# TODO: Fases 1 e 5 — Checar assimetria dos resíduos em log (hipótese de simetria aproximada de ln(1+Y)|X para expm1).
-# TODO: Documentar/reportar diferença entre mediana condicional (RMSLE) e média condicional (RMSE em dólares).
-# TODO: Fase 4 — Calcular matriz de correlação dos resíduos OOF (y_true - y_pred em log) para apoiar ensembling.
-# TODO: Fase 5 — Gerar insumos de explicabilidade global e local com SHAP (sem acoplar lógica em notebooks).
-# TODO: Fase 5 — Extrair top 10 piores resíduos absolutos e top 10 piores relativos com contexto do imóvel.
+# TODO: Fase 1 — Definir cálculo de RMSE em log1p(y) / RMSLE em y com
+#       validação de não negatividade após expm1.
+# TODO: Fases 1 e 5 — Checar assimetria dos resíduos em log (hipótese de
+#       simetria aproximada de ln(1+Y)|X para expm1).
+# TODO: Documentar/reportar diferença entre mediana condicional (RMSLE) e média
+#       condicional (RMSE em dólares).
+# TODO: Fase 4 — Calcular matriz de correlação dos resíduos OOF
+#       (y_true - y_pred em log) para apoiar ensembling.
+# TODO: Fase 5 — Gerar insumos de explicabilidade global e local com SHAP
+#       (sem acoplar lógica em notebooks).
+# TODO: Fase 5 — Extrair top 10 piores resíduos absolutos e top 10 piores
+#       relativos com contexto do imóvel.
 # TODO: Fase 5 — Estratificar erro por Neighborhood, SaleCondition e faixas de SalePrice.

@@ -1,0 +1,39 @@
+# Padrão global: normalizar texto para LF (evita diffs ruidosos Windows vs. Colab/Linux)
+* text=auto eol=lf
+
+# Forçar LF em código, documentação, configuração e notebooks
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.ipynb text eol=lf
+*.txt text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Manter CRLF apenas para scripts nativos do Windows
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Arquivos binários comuns
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.pdf binary
+*.wav binary
+*.flac binary
+*.mp3 binary
+*.parquet binary
+*.feather binary
+*.npy binary
+*.npz binary
+*.zip binary
+*.tar binary
+*.gz binary
+*.tif binary
+*.tiff binary

@@ -1,0 +1,43 @@
+# Dependências-alvo do Nível 4 — EuroSAT Vision, Calibração e Edge AI.
+# Arquivo curado manualmente contendo APENAS dependências diretas (sem versões
+# travadas neste scaffolding). Se desejar congelar a árvore transitiva exata por
+# SO, mantenha um lock file separado (ex.: requirements-lock.colab.txt).
+#
+# ALERTA DE HIGIENE (WINDOWS <-> COLAB):
+# - Nunca use `pip freeze > requirements.txt` cego.
+# - Evite pacotes exclusivos do Windows (ex.: pywin32, pywinpty, wmi, comtypes).
+# - Evite dependências transitivas não usadas diretamente (ex.: colorama).
+# - Evite wheels específicos de GPU/CUDA vindos do Colab (ex.: nvidia-*).
+# - No Colab, preserve `torch`/`torchvision` pré-instalados com CUDA quando compatível.
+# - Consulte ../docs/colab_and_backup_workflow.md antes de reutilizar no Colab.
+
+# Base numérica e métricas
+numpy
+pandas
+scikit-learn
+
+# Imagens e carregamento do dataset
+pillow
+datasets
+# Opcional para extensão futura multiespectral (13 bandas Sentinel-2 / GeoTIFF):
+# rasterio
+
+# Visão moderna e transfer learning
+torch
+torchvision
+timm
+transformers
+
+# Exportação e quantização (FP32 vs. INT8)
+onnx
+onnxruntime
+
+# Visualização e notebooks exploratórios
+matplotlib
+seaborn
+jupyterlab
+ipykernel
+
+# Qualidade, lint e testes
+pytest
+ruff

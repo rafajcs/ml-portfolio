@@ -1,0 +1,39 @@
+# Dependências-alvo do Nível 5 — AG News NLP, Fine-Tuning Eficiente e Deploy.
+# Arquivo curado manualmente contendo APENAS dependências diretas (sem versões
+# travadas neste scaffolding). Se desejar congelar a árvore transitiva exata por
+# SO, mantenha um lock file separado (ex.: requirements-lock.colab.txt).
+#
+# ALERTA DE HIGIENE (WINDOWS <-> COLAB):
+# - Nunca use `pip freeze > requirements.txt` cego.
+# - Evite pacotes exclusivos do Windows (ex.: pywin32, pywinpty, wmi, comtypes).
+# - Evite dependências transitivas não usadas diretamente (ex.: colorama).
+# - Evite wheels específicos de GPU/CUDA vindos do Colab (ex.: nvidia-*).
+# - No Colab, preserve `torch` pré-instalado com CUDA quando compatível.
+# - Consulte ../docs/colab_and_backup_workflow.md antes de reutilizar no Colab.
+
+# Base numérica e baseline linear
+numpy
+pandas
+scikit-learn
+
+# Ecossistema Hugging Face, fine-tuning eficiente (LoRA) e métricas
+datasets
+transformers
+peft
+accelerate
+torch
+evaluate
+
+# Deploy e publicação (Gradio / Hugging Face Spaces)
+gradio
+huggingface-hub
+
+# Visualização e notebooks exploratórios
+matplotlib
+seaborn
+jupyterlab
+ipykernel
+
+# Qualidade, lint e testes
+pytest
+ruff

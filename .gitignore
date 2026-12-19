@@ -1,0 +1,81 @@
+# =============================================================================
+# Dados (nunca versionar datasets locais; espelhar no Google Drive se necessário)
+# =============================================================================
+**/data/raw/*
+!**/data/raw/.gitkeep
+**/data/interim/*
+!**/data/interim/.gitkeep
+**/data/processed/*
+!**/data/processed/.gitkeep
+
+# =============================================================================
+# Artefatos, checkpoints, rodadas e modelos serializados
+# =============================================================================
+artifacts/
+**/artifacts/
+**/experiments/runs/*
+!**/experiments/runs/.gitkeep
+checkpoints/
+**/checkpoints/
+*.ckpt
+*.safetensors
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.bin
+*.cbm
+*.ubj
+
+# =============================================================================
+# Caches de Python, Jupyter, testes e linters
+# =============================================================================
+.ipynb_checkpoints/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# =============================================================================
+# Ambientes virtuais (um .venv isolado por subprojeto)
+# =============================================================================
+.venv/
+venv/
+ENV/
+env/
+
+# =============================================================================
+# Segredos, credenciais e tokens
+# =============================================================================
+.env
+.env.*
+!.env.example
+kaggle.json
+.kaggle/
+.huggingface/
+hf_token*
+.hf_token*
+huggingface_token*
+*.pem
+*.key
+
+# =============================================================================
+# Arquivos temporários de SO e editores
+# =============================================================================
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.swo
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json

@@ -1,0 +1,34 @@
+# Dependências-alvo do Nível 2 — Credit Card Fraud Detection (CPU local no Windows).
+# Arquivo curado manualmente contendo APENAS dependências diretas (sem versões
+# travadas neste scaffolding). Se desejar congelar a árvore transitiva exata por
+# SO, mantenha um lock file separado (ex.: requirements-lock.windows.txt).
+#
+# ALERTA DE HIGIENE (WINDOWS <-> COLAB):
+# - Nunca use `pip freeze > requirements.txt` cego.
+# - Evite pacotes exclusivos do Windows (ex.: pywin32, pywinpty, wmi, comtypes).
+# - Evite dependências transitivas não usadas diretamente (ex.: colorama).
+# - Evite wheels específicos de GPU/CUDA vindos do Colab (ex.: nvidia-*).
+# - Consulte ../docs/colab_and_backup_workflow.md antes de reutilizar no Colab.
+
+# Base numérica e tabular
+numpy
+pandas
+scipy
+
+# Modelagem supervisionada, não supervisionada e métricas
+scikit-learn
+imbalanced-learn
+xgboost
+
+# Visualização e notebooks exploratórios
+matplotlib
+seaborn
+jupyterlab
+ipykernel
+
+# Aquisição de dados (credenciais locais em ~/.kaggle/kaggle.json — nunca commitar)
+kaggle
+
+# Qualidade, lint e testes
+pytest
+ruff

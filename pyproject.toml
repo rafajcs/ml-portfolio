@@ -1,0 +1,42 @@
+# Configuração enxuta de qualidade e testes para o monorepo ml-portfolio.
+# Não instala dependências automaticamente; cada subprojeto gerencia seu próprio .venv.
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+extend-exclude = [
+    ".venv",
+    "venv",
+    "data",
+    "artifacts",
+    "experiments/runs",
+    ".ipynb_checkpoints",
+]
+
+[tool.ruff.lint]
+# PTH incentiva uso consistente de pathlib.Path (contrato multiplataforma Windows/Colab).
+select = ["E", "F", "I", "W", "B", "UP", "PTH"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "lf"
+
+[tool.pytest.ini_options]
+# IMPORTANTE: nunca execute `pytest` agregando múltiplos subprojetos em um único processo,
+# pois todos compartilham o nome de pacote `src/` (risco de colisão em `sys.modules` e de
+# mistura entre ambientes `.venv` isolados). Rode sempre de dentro do subprojeto alvo:
+#     python -m pytest tests
+python_files = ["test_*.py"]
+addopts = "-ra -q --import-mode=importlib"
+norecursedirs = [
+    ".venv",
+    "venv",
+    ".git",
+    "data",
+    "artifacts",
+    "experiments",
+    "notebooks",
+    "reports",
+    "docs",
+]
